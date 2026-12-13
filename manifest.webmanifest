@@ -1,0 +1,9 @@
+{
+  "name": "JO-MARC-EXPRESS",
+  "short_name": "JO-MARC",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#101b2b",
+  "theme_color": "#101b2b",
+  "description": "Marketplace angolano"
+}
