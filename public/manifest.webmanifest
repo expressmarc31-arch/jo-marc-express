@@ -1,9 +1,10 @@
 {
   "name": "JO-MARC-EXPRESS",
-  "short_name": "JO-MARC",
+  "short_name": "JM Express",
+  "description": "Marketplace angolano",
   "start_url": "/",
   "display": "standalone",
-  "background_color": "#101b2b",
-  "theme_color": "#101b2b",
-  "description": "Marketplace angolano"
+  "background_color": "#101827",
+  "theme_color": "#101827",
+  "icons": [{"src":"/icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]
 }
